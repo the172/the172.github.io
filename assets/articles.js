@@ -107,6 +107,12 @@ window.portfolioArticles = {
   ],
   "interview": [
     {
+      "date": "2026-11-11",
+      "title": "‘The beginning of the end’: MAGA-whispering pollster says Trump may not finish his term",
+      "dek": "Pollster Rich Baris, who called the Republican rout, predicts Democrats will take down Trump in “death by 1,000 cuts”",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1286776.html"
+    },
+    {
       "date": "2026-11-09",
       "title": "Korea’s OPCON, nuclear sub plans may stall during Trump’s remaining term, says ex-envoy",
       "dek": "Joseph Yun, the former chargé d’affaires ad interim at the US Embassy in Seoul, made the comments in a recent interview with Voice of America’s Korean language service",
@@ -416,6 +422,41 @@ window.portfolioArticles = {
   ],
   "latest": [
     {
+      "date": "2026-11-13",
+      "title": "Huang’s exit could send ripples through AI investments and US-China tech rivalry",
+      "dek": "The immediate test will come at next week’s APEC summit in China",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287235.html",
+      "type": "Analysis"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Nvidia’s Jensen Huang resigns in disgrace amid snowballing scandals",
+      "dek": "Huang’s resignation has led to growing uncertainties regarding the massive business ecosystem that Nvidia has built",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287172.html",
+      "type": "Analysis"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "US lawmakers move to tighten chip rules for China in wake of Nvidia spy allegations",
+      "dek": "Multiple bipartisan efforts are underway to establish stronger regulations on semiconductors, which could have ramifications for Korean businesses",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1286783.html",
+      "type": "Analysis"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "‘The beginning of the end’: MAGA-whispering pollster says Trump may not finish his term",
+      "dek": "Pollster Rich Baris, who called the Republican rout, predicts Democrats will take down Trump in “death by 1,000 cuts”",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1286776.html",
+      "type": "Interview"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Nvidia CEO scandal snowballs into controversy over Trump’s handling of national security",
+      "dek": "The US president had been briefed in May but took no action, according to The New York Times",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1286613.html",
+      "type": "Analysis"
+    },
+    {
       "date": "2026-11-09",
       "title": "Korea’s OPCON, nuclear sub plans may stall during Trump’s remaining term, says ex-envoy",
       "dek": "Joseph Yun, the former chargé d’affaires ad interim at the US Embassy in Seoul, made the comments in a recent interview with Voice of America’s Korean language service",
@@ -442,46 +483,21 @@ window.portfolioArticles = {
       "dek": "Trump will face a Democratic-controlled Congress for the remaining two years of his presidency",
       "url": "https://english.hani.co.kr/arti/english_edition/e_international/1285741.html",
       "type": "Analysis"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "US consumer advocacy group slams Coupang’s ‘weaponization’ of US trade policy against Korean regulation",
-      "dek": "Public Citizen issued a policy memo in which it said that Coupang has “enlisted all available avenues to lobby for US lawmakers to pressure the South Korean government on its behalf”",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1285373.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "US declines to clarify visa problems faced by Korean politicians",
-      "dek": "The US Department of State said that its policy is to review all visa applications on a case-by-case basis",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1285070.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-10-26",
-      "title": "US-Korea ties at ‘uniquely dangerous moment,’ but investment is the new backstop",
-      "dek": "Adam Farrar, who served as NSC Korea director under Trump and Biden, predicts OPCON transfer is the most likely issue to advance, while nuclear submarines and enrichment face stiff resistance from the US bureaucracy",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1284215.html",
-      "type": "Interview"
-    },
-    {
-      "date": "2026-10-23",
-      "title": "Chief of US 8th Army calls unit a ‘global force,’ hinting at deployment beyond Korea",
-      "dek": "The comments are read as suggesting that the force could take on a bigger role in checking China or responding to a crisis in the Taiwan Strait",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1283901.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-10-16",
-      "title": "US midterms: A contest of money vs. public sentiment",
-      "dek": "When one party has seemingly unlimited resources to buy ads that bring candidates and their ideas into voters’ living rooms, it’s hard not to feel skeptical about the supposed blue wave",
-      "url": "https://english.hani.co.kr/arti/english_edition/english_editorials/1282792.html",
-      "type": "Correspondent’s Column"
     }
   ],
   "_checked": [
     "https://english.hani.co.kr/arti/english_edition/english_editorials",
     "https://english.hani.co.kr/arti/english_edition/list",
+    "1287516",
+    "1287358",
+    "1287242",
+    "1287235",
+    "1287212",
+    "1287197",
+    "1287172",
+    "1286783",
+    "1286776",
+    "1286613",
     "1286399",
     "1286177",
     "1286159",
@@ -539,6 +555,7 @@ window.portfolioArticles = {
     "1278329",
     "1277951",
     "1277746",
+    "1277422",
     "1277408",
     "1276312",
     "1276306",
@@ -546,6 +563,7 @@ window.portfolioArticles = {
     "1275904",
     "1275731",
     "1275521",
+    "1275178",
     "1274512",
     "1273865",
     "1273860",
@@ -655,7 +673,9 @@ window.portfolioArticles = {
     "748512",
     "727561",
     "596370",
+    "594652",
     "587926",
+    "480550",
     "478346",
     "193609"
   ]
