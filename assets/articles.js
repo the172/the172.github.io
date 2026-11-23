@@ -107,6 +107,18 @@ window.portfolioArticles = {
   ],
   "interview": [
     {
+      "date": "2026-11-17",
+      "title": "Midterm rout opens door to ending Trumpism, but MAGA base is here to stay",
+      "dek": "Democrats’ big win in the US midterm elections may have created the best opening yet to bring an end to Trumpism, Harvard scholar Theda Skocpol says, but she warns that a movement that has captured one of America’s two major parties will not be dislodged by a single defeat",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287722.html"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Huang’s resignation could slow AI progress in both US and China, former Commerce official says",
+      "dek": "Michael Deng, who previously worked as a policy adviser at the Commerce Department’s CHIPS Program Office, speaks to the Hankyoreh about the implications of the Nvidia CEO’s downfall",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287556.html"
+    },
+    {
       "date": "2026-11-11",
       "title": "‘The beginning of the end’: MAGA-whispering pollster says Trump may not finish his term",
       "dek": "Pollster Rich Baris, who called the Republican rout, predicts Democrats will take down Trump in “death by 1,000 cuts”",
@@ -422,6 +434,41 @@ window.portfolioArticles = {
   ],
   "latest": [
     {
+      "date": "2026-11-17",
+      "title": "Trump says Kim Jong-un ‘may come’ to China, saying it’s ‘up to President Xi’",
+      "dek": "The US president left the door open to meeting the North Korean leader on the sidelines of the US-China-Russia summit scheduled for this week",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287751.html",
+      "type": "Analysis"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Midterm rout opens door to ending Trumpism, but MAGA base is here to stay",
+      "dek": "Democrats’ big win in the US midterm elections may have created the best opening yet to bring an end to Trumpism, Harvard scholar Theda Skocpol says, but she warns that a movement that has captured one of America’s two major parties will not be dislodged by a single defeat",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287722.html",
+      "type": "Interview"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "US court strikes down DHS rule that would’ve limited stays for foreign students, journalists",
+      "dek": "The court vacated the rule, finding it to be an “arbitrary, capricious, an abuse of discretion, and otherwise not in accordance with law”",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287702.html",
+      "type": "Analysis"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Huang’s resignation could slow AI progress in both US and China, former Commerce official says",
+      "dek": "Michael Deng, who previously worked as a policy adviser at the Commerce Department’s CHIPS Program Office, speaks to the Hankyoreh about the implications of the Nvidia CEO’s downfall",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287556.html",
+      "type": "Interview"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Leaders of US, China, Russia set to meet for first-ever trilateral summit this week",
+      "dek": "Trump, Xi and Putin will meet on the sidelines of the APEC summit in China, with nuclear arms reduction expected to be discussed",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287531.html",
+      "type": "Analysis"
+    },
+    {
       "date": "2026-11-13",
       "title": "Huang’s exit could send ripples through AI investments and US-China tech rivalry",
       "dek": "The immediate test will come at next week’s APEC summit in China",
@@ -448,46 +495,25 @@ window.portfolioArticles = {
       "dek": "Pollster Rich Baris, who called the Republican rout, predicts Democrats will take down Trump in “death by 1,000 cuts”",
       "url": "https://english.hani.co.kr/arti/english_edition/e_international/1286776.html",
       "type": "Interview"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "Nvidia CEO scandal snowballs into controversy over Trump’s handling of national security",
-      "dek": "The US president had been briefed in May but took no action, according to The New York Times",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1286613.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Korea’s OPCON, nuclear sub plans may stall during Trump’s remaining term, says ex-envoy",
-      "dek": "Joseph Yun, the former chargé d’affaires ad interim at the US Embassy in Seoul, made the comments in a recent interview with Voice of America’s Korean language service",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1286399.html",
-      "type": "Interview"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "After midterms, Trump floats 300% tariffs, says US may have to ‘destroy rest of’ Iran",
-      "dek": "한겨레는 신뢰, 공정을 바탕으로 최신 뉴스와 심층 보도, 칼럼 등을 제공합니다. 정치, 사회, 경제, 문화, 젠더, 기후변화 등 각 분야의 폭 넓은 인사이트를 경험해보세요.",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1286159.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "‘Extinction-level event’: Republicans turn on Trump after midterms rout",
-      "dek": "After a disastrous midterm performance by the Republicans, some in the party are calling for a shake-up of top officials at the White House",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1286151.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Blue wave breaks through Republican strongholds, handing Democrats the Senate and House",
-      "dek": "Trump will face a Democratic-controlled Congress for the remaining two years of his presidency",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1285741.html",
-      "type": "Analysis"
     }
   ],
   "_checked": [
     "https://english.hani.co.kr/arti/english_edition/english_editorials",
     "https://english.hani.co.kr/arti/english_edition/list",
+    "1288628",
+    "1288608",
+    "1288377",
+    "1288366",
+    "1288356",
+    "1288348",
+    "1288316",
+    "1287963",
+    "1287887",
+    "1287751",
+    "1287722",
+    "1287702",
+    "1287556",
+    "1287531",
     "1287516",
     "1287358",
     "1287242",
@@ -669,6 +695,7 @@ window.portfolioArticles = {
     "958446",
     "897439",
     "844517",
+    "759695",
     "753623",
     "748512",
     "727561",
