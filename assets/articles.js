@@ -107,6 +107,24 @@ window.portfolioArticles = {
   ],
   "interview": [
     {
+      "date": "2026-11-30",
+      "title": "Midterm defeat won’t derail Trump’s ‘counterrevolution,’ says MAGA historian Victor Hanson",
+      "dek": "Victor Davis Hanson speaks to the Hankyoreh about the enduring legacy of Trump’s “counterrevolution”",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289746.html"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Freshman Democrat says Trump pushed ordinary Americans into politics",
+      "dek": "Zack Mullock of New Jersey said the most common question he got from voters on the campaign trail was “Will you be a decent human being?”",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289088.html"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Texas Democrat who flipped GOP border seat says voters rejected ‘cruel’ immigration policy",
+      "dek": "The Hankyoreh speaks to Congresswoman-elect Katy Padilla Stout about her victory in Texas",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289009.html"
+    },
+    {
       "date": "2026-11-17",
       "title": "Midterm rout opens door to ending Trumpism, but MAGA base is here to stay",
       "dek": "Democrats’ big win in the US midterm elections may have created the best opening yet to bring an end to Trumpism, Harvard scholar Theda Skocpol says, but she warns that a movement that has captured one of America’s two major parties will not be dislodged by a single defeat",
@@ -261,6 +279,12 @@ window.portfolioArticles = {
       "title": "US House committee accuses Korea of targeting Coupang to ‘advantage’ domestic firms",
       "dek": "A spokesperson for the Judiciary Committee hinted at possible legislation aimed at stopping “discriminatory enforcement” against American businesses",
       "url": "https://english.hani.co.kr/arti/english_edition/e_international/1245177.html"
+    },
+    {
+      "date": "2026-01-29",
+      "title": "As tensions flare over Coupang, US warns Korea against subjecting American execs to ‘discriminatory criminal liability’",
+      "dek": "The letter comes amid tensions over a whole-of-government response to allegations against Coupang, an e-commerce retailer that primarily operates in Korea but is incorporated in the US",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1242386.html"
     },
     {
       "date": "2026-01-02",
@@ -434,6 +458,55 @@ window.portfolioArticles = {
   ],
   "latest": [
     {
+      "date": "2026-11-30",
+      "title": "Midterm defeat won’t derail Trump’s ‘counterrevolution,’ says MAGA historian Victor Hanson",
+      "dek": "Victor Davis Hanson speaks to the Hankyoreh about the enduring legacy of Trump’s “counterrevolution”",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289746.html",
+      "type": "Interview"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "US holds tariffs on Korea at 15% but takes issue with Seoul’s semiconductor strategy",
+      "dek": "The Office of the US Trade Representative said Korea’s dominance in the memory chip sector was the result of “outsized government support”",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289431.html",
+      "type": "Analysis"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Freshman Democrat says Trump pushed ordinary Americans into politics",
+      "dek": "Zack Mullock of New Jersey said the most common question he got from voters on the campaign trail was “Will you be a decent human being?”",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289088.html",
+      "type": "Interview"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Five major investigations faced by Huang cast doubt on longevity of his return to Nvidia",
+      "dek": "If any of the investigations uncover serious wrongdoing by Huang, his future at the company could once again be in jeopardy",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289055.html",
+      "type": "Analysis"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Texas Democrat who flipped GOP border seat says voters rejected ‘cruel’ immigration policy",
+      "dek": "The Hankyoreh speaks to Congresswoman-elect Katy Padilla Stout about her victory in Texas",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289009.html",
+      "type": "Interview"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "US Democrats promise hearings on Trump’s tariffs and investment deals with Korea and others",
+      "dek": "With their biggest majority in the House since 1992, Democrats are gearing up for a showdown with the White House",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1288832.html",
+      "type": "Analysis"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Nvidia board comes under fire for reinstating Huang mid-investigation",
+      "dek": "Jensen Huang and Nvidia face multiple investigations after his admission of an affair with a woman whom some have accused of working with Chinese intelligence",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1288815.html",
+      "type": "Analysis"
+    },
+    {
       "date": "2026-11-17",
       "title": "Trump says Kim Jong-un ‘may come’ to China, saying it’s ‘up to President Xi’",
       "dek": "The US president left the door open to meeting the North Korean leader on the sidelines of the US-China-Russia summit scheduled for this week",
@@ -446,60 +519,26 @@ window.portfolioArticles = {
       "dek": "Democrats’ big win in the US midterm elections may have created the best opening yet to bring an end to Trumpism, Harvard scholar Theda Skocpol says, but she warns that a movement that has captured one of America’s two major parties will not be dislodged by a single defeat",
       "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287722.html",
       "type": "Interview"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "US court strikes down DHS rule that would’ve limited stays for foreign students, journalists",
-      "dek": "The court vacated the rule, finding it to be an “arbitrary, capricious, an abuse of discretion, and otherwise not in accordance with law”",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287702.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "Huang’s resignation could slow AI progress in both US and China, former Commerce official says",
-      "dek": "Michael Deng, who previously worked as a policy adviser at the Commerce Department’s CHIPS Program Office, speaks to the Hankyoreh about the implications of the Nvidia CEO’s downfall",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287556.html",
-      "type": "Interview"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "Leaders of US, China, Russia set to meet for first-ever trilateral summit this week",
-      "dek": "Trump, Xi and Putin will meet on the sidelines of the APEC summit in China, with nuclear arms reduction expected to be discussed",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287531.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "Huang’s exit could send ripples through AI investments and US-China tech rivalry",
-      "dek": "The immediate test will come at next week’s APEC summit in China",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287235.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "Nvidia’s Jensen Huang resigns in disgrace amid snowballing scandals",
-      "dek": "Huang’s resignation has led to growing uncertainties regarding the massive business ecosystem that Nvidia has built",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287172.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "US lawmakers move to tighten chip rules for China in wake of Nvidia spy allegations",
-      "dek": "Multiple bipartisan efforts are underway to establish stronger regulations on semiconductors, which could have ramifications for Korean businesses",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1286783.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "‘The beginning of the end’: MAGA-whispering pollster says Trump may not finish his term",
-      "dek": "Pollster Rich Baris, who called the Republican rout, predicts Democrats will take down Trump in “death by 1,000 cuts”",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1286776.html",
-      "type": "Interview"
     }
   ],
   "_checked": [
     "https://english.hani.co.kr/arti/english_edition/english_editorials",
     "https://english.hani.co.kr/arti/english_edition/list",
+    "1289746",
+    "1289723",
+    "1289719",
+    "1289468",
+    "1289455",
+    "1289449",
+    "1289431",
+    "1289403",
+    "1289292",
+    "1289280",
+    "1289088",
+    "1289055",
+    "1289009",
+    "1288832",
+    "1288815",
     "1288628",
     "1288608",
     "1288377",
@@ -636,6 +675,7 @@ window.portfolioArticles = {
     "1248436",
     "1247860",
     "1247858",
+    "1247673",
     "1246986",
     "1246543",
     "1246352",
@@ -644,6 +684,7 @@ window.portfolioArticles = {
     "1243767",
     "1243148",
     "1242604",
+    "1242386",
     "1241740",
     "1237781",
     "1233683",
@@ -690,6 +731,7 @@ window.portfolioArticles = {
     "1169117",
     "1163554",
     "1029344",
+    "994918",
     "972183",
     "969998",
     "958446",
