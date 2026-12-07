@@ -107,10 +107,22 @@ window.portfolioArticles = {
   ],
   "interview": [
     {
+      "date": "2026-12-07",
+      "title": "‘Using the US to bully Korea’: Coupang’s lobbying comes under scrutiny",
+      "dek": "Melinda St. Louis, the director of the consumer advocacy group’s Global Trade Watch, speaks to the Hankyoreh about Coupang’s pressure campaign against Korean regulation",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1290840.html"
+    },
+    {
       "date": "2026-11-30",
       "title": "Midterm defeat won’t derail Trump’s ‘counterrevolution,’ says MAGA historian Victor Hanson",
       "dek": "Victor Davis Hanson speaks to the Hankyoreh about the enduring legacy of Trump’s “counterrevolution”",
       "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289746.html"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "LA democratic socialist who ousted 5-term incumbent says voters want more than opposition to Trump",
+      "dek": "The Incoming LA congresswoman Angela Gonzales-Torres spoke to the Hankyoreh about ICE, Medicare for All and her vote against Jeffries",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289793.html"
     },
     {
       "date": "2026-11-25",
@@ -356,6 +368,12 @@ window.portfolioArticles = {
       "dek": "On North Korea’s weapons-development roadmap, U.S. policy outlook, and prospects for renewed dialogue."
     },
     {
+      "date": "2025-04-03",
+      "title": "Trump’s plot to seize control of US higher education using charges of antisemitism",
+      "dek": "Robert Newton, a former senior research scientist and current member of the Columbia University AAUP Executive Committee, speaks to the Hankyoreh about the ongoing war between the Trump administration and Columbia University",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1190500.html"
+    },
+    {
       "date": "2025-04",
       "dateDisplay": "April 2025",
       "title": "Kimberly Clausing",
@@ -458,10 +476,24 @@ window.portfolioArticles = {
   ],
   "latest": [
     {
+      "date": "2026-12-07",
+      "title": "‘Using the US to bully Korea’: Coupang’s lobbying comes under scrutiny",
+      "dek": "Melinda St. Louis, the director of the consumer advocacy group’s Global Trade Watch, speaks to the Hankyoreh about Coupang’s pressure campaign against Korean regulation",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1290840.html",
+      "type": "Interview"
+    },
+    {
       "date": "2026-11-30",
       "title": "Midterm defeat won’t derail Trump’s ‘counterrevolution,’ says MAGA historian Victor Hanson",
       "dek": "Victor Davis Hanson speaks to the Hankyoreh about the enduring legacy of Trump’s “counterrevolution”",
       "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289746.html",
+      "type": "Interview"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "LA democratic socialist who ousted 5-term incumbent says voters want more than opposition to Trump",
+      "dek": "The Incoming LA congresswoman Angela Gonzales-Torres spoke to the Hankyoreh about ICE, Medicare for All and her vote against Jeffries",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289793.html",
       "type": "Interview"
     },
     {
@@ -505,25 +537,20 @@ window.portfolioArticles = {
       "dek": "Jensen Huang and Nvidia face multiple investigations after his admission of an affair with a woman whom some have accused of working with Chinese intelligence",
       "url": "https://english.hani.co.kr/arti/english_edition/e_international/1288815.html",
       "type": "Analysis"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Trump says Kim Jong-un ‘may come’ to China, saying it’s ‘up to President Xi’",
-      "dek": "The US president left the door open to meeting the North Korean leader on the sidelines of the US-China-Russia summit scheduled for this week",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287751.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Midterm rout opens door to ending Trumpism, but MAGA base is here to stay",
-      "dek": "Democrats’ big win in the US midterm elections may have created the best opening yet to bring an end to Trumpism, Harvard scholar Theda Skocpol says, but she warns that a movement that has captured one of America’s two major parties will not be dislodged by a single defeat",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1287722.html",
-      "type": "Interview"
     }
   ],
   "_checked": [
     "https://english.hani.co.kr/arti/english_edition/english_editorials",
     "https://english.hani.co.kr/arti/english_edition/list",
+    "1290840",
+    "1290829",
+    "1290819",
+    "1290605",
+    "1290598",
+    "1290585",
+    "1290547",
+    "1290192",
+    "1289793",
     "1289746",
     "1289723",
     "1289719",
@@ -629,6 +656,7 @@ window.portfolioArticles = {
     "1275731",
     "1275521",
     "1275178",
+    "1274595",
     "1274512",
     "1273865",
     "1273860",
@@ -641,6 +669,7 @@ window.portfolioArticles = {
     "1269862",
     "1269857",
     "1269055",
+    "1267547",
     "1267534",
     "1266452",
     "1264404",
@@ -670,6 +699,7 @@ window.portfolioArticles = {
     "1249590",
     "1249585",
     "1249024",
+    "1248656",
     "1248654",
     "1248643",
     "1248436",
@@ -686,6 +716,7 @@ window.portfolioArticles = {
     "1242604",
     "1242386",
     "1241740",
+    "1238322",
     "1237781",
     "1233683",
     "1230356",
@@ -703,7 +734,9 @@ window.portfolioArticles = {
     "1218053",
     "1218050",
     "1217834",
+    "1217832",
     "1217590",
+    "1216781",
     "1216359",
     "1215783",
     "1215343",
@@ -721,6 +754,7 @@ window.portfolioArticles = {
     "1194293",
     "1194137",
     "1193918",
+    "1190500",
     "1190063",
     "1188839",
     "1188830",
@@ -728,19 +762,23 @@ window.portfolioArticles = {
     "1181896",
     "1174713",
     "1170503",
+    "1169312",
     "1169117",
     "1163554",
     "1029344",
     "994918",
     "972183",
     "969998",
+    "964468",
     "958446",
     "897439",
+    "872844",
     "844517",
     "759695",
     "753623",
     "748512",
     "727561",
+    "621585",
     "596370",
     "594652",
     "587926",
