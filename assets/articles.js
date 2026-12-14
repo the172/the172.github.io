@@ -107,6 +107,12 @@ window.portfolioArticles = {
   ],
   "interview": [
     {
+      "date": "2026-12-08",
+      "title": "AI’s encryption findings are ‘very unlikely’ to pose a real threat, says expert",
+      "dek": "Bruce Schneier, a respected encryption expert, said that he opposes US moves to halt AI companies’ encryption research",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1291033.html"
+    },
+    {
       "date": "2026-12-07",
       "title": "‘Using the US to bully Korea’: Coupang’s lobbying comes under scrutiny",
       "dek": "Melinda St. Louis, the director of the consumer advocacy group’s Global Trade Watch, speaks to the Hankyoreh about Coupang’s pressure campaign against Korean regulation",
@@ -293,6 +299,12 @@ window.portfolioArticles = {
       "url": "https://english.hani.co.kr/arti/english_edition/e_international/1245177.html"
     },
     {
+      "date": "2026-02-09",
+      "title": "US pressures South Korea to eliminate ‘non-tariff barriers,’ taking issue with regulation",
+      "dek": "Korea is doing all that it can to prevent the rising trade tensions from derailing security agreements reached last fall",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1244140.html"
+    },
+    {
       "date": "2026-01-29",
       "title": "As tensions flare over Coupang, US warns Korea against subjecting American execs to ‘discriminatory criminal liability’",
       "dek": "The letter comes amid tensions over a whole-of-government response to allegations against Coupang, an e-commerce retailer that primarily operates in Korea but is incorporated in the US",
@@ -323,6 +335,12 @@ window.portfolioArticles = {
       "dek": "On the Partner with Korea Act, U.S.–Korea visa tensions after the Georgia ICE raid, and bipartisan hopes for the E-4 professional visa bill.",
       "url": "https://english.hani.co.kr/arti/english_edition/e_international/1222166.html",
       "headline": "Passing ‘Partner with Korea Act’ would be ‘best apology’ US could offer Korea for Georgia raid, says congresswoman"
+    },
+    {
+      "date": "2025-09-19",
+      "title": "Echoes of the fascist past in far right’s growing global network",
+      "dek": "Charles Derber, a renowned scholar of authoritarianism, noted that right-wing authoritarian movements often “feed off of each other” and view one another as a testament to the validity of their own politics",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1219717.html"
     },
     {
       "date": "2025-09-16",
@@ -476,6 +494,27 @@ window.portfolioArticles = {
   ],
   "latest": [
     {
+      "date": "2026-12-08",
+      "title": "AI’s encryption findings are ‘very unlikely’ to pose a real threat, says expert",
+      "dek": "Bruce Schneier, a respected encryption expert, said that he opposes US moves to halt AI companies’ encryption research",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1291033.html",
+      "type": "Interview"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "NSA weighs curbs on AI cryptography research amid warnings from firms",
+      "dek": "At least three AI companies told the NSA that they were making faster progress than anticipated on tasks that could eventually crack encryption",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1291005.html",
+      "type": "Analysis"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Trump threatens to pull troops from Asia if US government shuts down",
+      "dek": "His remarks come amid a standoff with Democrats over military spending on the war with Iran",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1290997.html",
+      "type": "Analysis"
+    },
+    {
       "date": "2026-12-07",
       "title": "‘Using the US to bully Korea’: Coupang’s lobbying comes under scrutiny",
       "dek": "Melinda St. Louis, the director of the consumer advocacy group’s Global Trade Watch, speaks to the Hankyoreh about Coupang’s pressure campaign against Korean regulation",
@@ -516,32 +555,22 @@ window.portfolioArticles = {
       "dek": "If any of the investigations uncover serious wrongdoing by Huang, his future at the company could once again be in jeopardy",
       "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289055.html",
       "type": "Analysis"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Texas Democrat who flipped GOP border seat says voters rejected ‘cruel’ immigration policy",
-      "dek": "The Hankyoreh speaks to Congresswoman-elect Katy Padilla Stout about her victory in Texas",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1289009.html",
-      "type": "Interview"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "US Democrats promise hearings on Trump’s tariffs and investment deals with Korea and others",
-      "dek": "With their biggest majority in the House since 1992, Democrats are gearing up for a showdown with the White House",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1288832.html",
-      "type": "Analysis"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Nvidia board comes under fire for reinstating Huang mid-investigation",
-      "dek": "Jensen Huang and Nvidia face multiple investigations after his admission of an affair with a woman whom some have accused of working with Chinese intelligence",
-      "url": "https://english.hani.co.kr/arti/english_edition/e_international/1288815.html",
-      "type": "Analysis"
     }
   ],
   "_checked": [
     "https://english.hani.co.kr/arti/english_edition/english_editorials",
     "https://english.hani.co.kr/arti/english_edition/list",
+    "1291903",
+    "1291892",
+    "1291891",
+    "1291886",
+    "1291873",
+    "1291863",
+    "1291855",
+    "1291852",
+    "1291033",
+    "1291005",
+    "1290997",
     "1290840",
     "1290829",
     "1290819",
@@ -711,6 +740,7 @@ window.portfolioArticles = {
     "1246352",
     "1245204",
     "1245177",
+    "1244140",
     "1243767",
     "1243148",
     "1242604",
@@ -718,8 +748,10 @@ window.portfolioArticles = {
     "1241740",
     "1238322",
     "1237781",
+    "1237158",
     "1233683",
     "1230356",
+    "1228650",
     "1227797",
     "1226216",
     "1225951",
@@ -728,6 +760,7 @@ window.portfolioArticles = {
     "1222166",
     "1221824",
     "1220054",
+    "1219717",
     "1219041",
     "1218850",
     "1218239",
@@ -784,6 +817,7 @@ window.portfolioArticles = {
     "587926",
     "480550",
     "478346",
-    "193609"
+    "193609",
+    "185145"
   ]
 };
